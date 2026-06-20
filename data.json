@@ -1,0 +1,20 @@
+{
+  "titulo": "Dashboard de Adquisición · Hospital Capilar",
+  "subtitulo": "Datos demo — sustituidlos con vuestro análisis del dataset",
+  "kpis": [
+    {"value": "624", "label": "Leads totales"},
+    {"value": "18.4%", "label": "Conversion rate"},
+    {"value": "147€", "label": "CAC medio"},
+    {"value": "3.2x", "label": "CLV / CAC"}
+  ],
+  "timeseries": {
+    "label": "Leads por mes",
+    "labels": ["Ene", "Feb", "Mar", "Abr", "May", "Jun"],
+    "values": [82, 95, 108, 112, 118, 109]
+  },
+  "channels": {
+    "label": "Leads por canal",
+    "labels": ["Meta Ads", "Google Ads", "Orgánico", "Referrals", "Email"],
+    "values": [248, 156, 112, 68, 40]
+  }
+}

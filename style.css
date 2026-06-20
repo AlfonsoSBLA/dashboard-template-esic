@@ -1,0 +1,79 @@
+:root{
+  --blue:#1A4ECA;
+  --blue-deep:#0A2E80;
+  --blue-soft:#E8EEFC;
+  --orange:#FF6B00;
+  --orange-soft:#FFE5D0;
+  --ink:#0F172A;
+  --paper:#F7F9FC;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{
+  font-family:'DM Sans',system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.5;
+}
+header{
+  background:var(--blue-deep);
+  color:white;
+  padding:48px 64px 40px;
+}
+.brand{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:32px;font-family:'JetBrains Mono',monospace;font-size:14px;opacity:.85}
+.logo{font-weight:700;color:var(--orange);font-size:18px}
+h1{font-family:'Inter',sans-serif;font-weight:900;font-size:56px;line-height:1.1;margin-bottom:8px}
+header p{font-size:20px;opacity:.85}
+
+main{padding:48px 64px;max-width:1400px;margin:auto}
+
+.kpis{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+  gap:20px;
+  margin-bottom:48px;
+}
+.kpi{
+  background:white;
+  border-radius:14px;
+  padding:32px;
+  box-shadow:0 2px 8px rgba(10,46,128,.06);
+  border-left:5px solid var(--orange);
+}
+.kpi .value{display:block;font-family:'Inter',sans-serif;font-weight:900;font-size:48px;color:var(--blue-deep);line-height:1.05}
+.kpi .label{display:block;margin-top:6px;font-size:14px;text-transform:uppercase;letter-spacing:.06em;color:var(--ink);opacity:.7;font-family:'JetBrains Mono',monospace}
+
+.chart-block{
+  background:white;
+  border-radius:14px;
+  padding:32px;
+  margin-bottom:32px;
+  box-shadow:0 2px 8px rgba(10,46,128,.06);
+}
+.chart-block h2{font-family:'Inter',sans-serif;font-weight:700;font-size:24px;color:var(--blue-deep);margin-bottom:24px}
+canvas{max-height:380px}
+
+.filter-block{
+  background:var(--blue-soft);
+  border-radius:14px;
+  padding:24px 32px;
+  display:flex;
+  gap:16px;
+  align-items:center;
+}
+.filter-block label{font-weight:500;color:var(--blue-deep)}
+.filter-block select{padding:10px 16px;border:2px solid var(--blue);border-radius:8px;font-size:16px;background:white;color:var(--blue-deep);font-family:inherit}
+
+footer{
+  padding:48px 64px;
+  text-align:center;
+  font-family:'JetBrains Mono',monospace;
+  font-size:13px;
+  color:var(--ink);
+  opacity:.6;
+}
+
+@media(max-width:720px){
+  header{padding:32px 24px}
+  h1{font-size:36px}
+  main{padding:32px 24px}
+}

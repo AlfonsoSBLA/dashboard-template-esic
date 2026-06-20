@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dashboard · {{titulo}}</title>
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&family=DM+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+<header>
+  <div class="brand">
+    <span class="logo">growth4u</span>
+    <span class="ctx">ESIC · MUDM0024 · Hospital Capilar</span>
+  </div>
+  <h1 id="titulo">Dashboard de Adquisición</h1>
+  <p id="subtitulo">Filtra el dataset · acción inmediata</p>
+</header>
+
+<main>
+  <section class="kpis">
+    <div class="kpi" id="kpi-1"><span class="value">—</span><span class="label">KPI hero 1</span></div>
+    <div class="kpi" id="kpi-2"><span class="value">—</span><span class="label">KPI hero 2</span></div>
+    <div class="kpi" id="kpi-3"><span class="value">—</span><span class="label">KPI hero 3</span></div>
+    <div class="kpi" id="kpi-4"><span class="value">—</span><span class="label">KPI hero 4</span></div>
+  </section>
+
+  <section class="chart-block">
+    <h2>Evolución temporal</h2>
+    <canvas id="chart-timeseries"></canvas>
+  </section>
+
+  <section class="chart-block">
+    <h2>Comparativa por canal</h2>
+    <canvas id="chart-channels"></canvas>
+  </section>
+
+  <section class="filter-block">
+    <label for="filter-fecha">Filtro por mes:</label>
+    <select id="filter-fecha"><option value="all">Todos</option></select>
+  </section>
+</main>
+
+<footer>
+  <p>Trabajo grupal · MUDM0024 · ESIC · 2026</p>
+  <p>Datos: hospital-capilar-maestro · sintético generado para el curso</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
